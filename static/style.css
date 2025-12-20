@@ -1,0 +1,113 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+}
+
+form.add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form.add-form input[type="text"],
+form.add-form input[type="date"] {
+  flex: 1;
+  padding: 8px;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.add {
+  background-color: #4caf50;
+  color: white;
+}
+
+button.delete {
+  background-color: #e74c3c;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.today {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+.done {
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.completed {
+    color: gray;
+    text-decoration: line-through;
+}
+
+
+/* ---------- スマホ対応 ---------- */
+@media (max-width: 600px) {
+
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    form.add-form {
+        flex-direction: column;
+    }
+
+    form.add-form input,
+    form.add-form button {
+        width: 100%;
+    }
+
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    li div {
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        gap: 6px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 10px;
+    }
+}
